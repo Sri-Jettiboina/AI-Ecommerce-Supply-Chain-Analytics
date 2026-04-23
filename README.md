@@ -197,7 +197,7 @@ python Ecommerce_AI_Analysis.py
 Supply Chain Analytics Manager | Cigna Health  
 Jersey City, NJ | Open to Relocation  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://lnkd.in/gbRu2PMt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/sri-devi-9301401a4/)
 [![Email](https://img.shields.io/badge/Email-srijettiboina06%40gmail.com-D14836?style=flat&logo=gmail)](mailto:srijettiboina06@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Sri--Jettiboina-181717?style=flat&logo=github)](https://github.com/Sri-Jettiboina)
 [![Tableau](https://img.shields.io/badge/Tableau-Public%20Profile-E97627?style=flat&logo=tableau)](https://public.tableau.com/app/profile/uma.sridevi.jettiboina)
